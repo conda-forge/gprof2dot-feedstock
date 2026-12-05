@@ -1,13 +1,13 @@
 {% set name = "gprof2dot" %}
-{% set version = "2025.4.14" %}
+{% set version = "2026.12.5" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/gprof2dot-{{ version }}.tar.gz
-  sha256: 35743e2d2ca027bf48fa7cba37021aaf4a27beeae1ae8e05a50b55f1f921a6ce
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/gprof2dot-{{ version }}.tar.gz
+  sha256: 905dcf9a69a7efd8ed2ee879db922eb27de20d61df7065983f1ee4111a1f6f1a
 
 build:
   entry_points:
